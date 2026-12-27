@@ -49,7 +49,7 @@ You can do the following with the current bridge:
 - Load a committed module in Node. This step does not need the Rattle compiler.
 - Call the committed examples in the [playground](https://wasmbridge.com/playground).
 - Check the supported `requires` forms at the JavaScript boundary.
-- Compare an exported function with `rattle interpret`.
+- Run `wasmbridge compare` to drive `rattle interpret` for each exported function. That command prints the interpreter result. It does not call the built module.
 
 The committed examples cover these calls:
 
