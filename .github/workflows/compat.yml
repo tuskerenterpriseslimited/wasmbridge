@@ -23,7 +23,7 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: node scripts/check-upstream.mjs
       - name: Upload the upstream head record
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: upstream-heads
           path: compat/upstream-heads.latest.txt
